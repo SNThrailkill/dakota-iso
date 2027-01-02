@@ -39,7 +39,7 @@ OUT="$(realpath -m -- "$3")"
 IMAGE="${4:-localhost/dakota-gnome-setup-live}"
 EPOCH="${SOURCE_DATE_EPOCH:-1321009871}"
 ESP_TYPE=c12a7328-f81f-11d2-ba4b-00a0c93ec93b
-FEDORA_IMAGE="${FEDORA_IMAGE:-registry.fedoraproject.org/fedora:43@sha256:540a478fc25d266a6c63f13050b6dfd6232e9937c8af9025e7eb3c4e6e7d8a51}"
+FEDORA_IMAGE="${FEDORA_IMAGE:-registry.fedoraproject.org/fedora:46@sha256:f255f3d90d94214d76e4c5c642d26e57d6d9766ce84b6a74667dc0742e08c489}"
 # shellcheck disable=SC2054 # commas belong to the mkfs.erofs options
 EROFS_OPTIONS=(-zlzma,level=6,dictsize=8388608 -C1048576 -Eall-fragments,fragdedupe=inode)
 [[ "${VAR_TREE}" == - || -d "${VAR_TREE}" ]] || die "VAR_TREE must be a directory or -"
